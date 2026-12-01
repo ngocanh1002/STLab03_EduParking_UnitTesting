@@ -1,0 +1,18 @@
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[31mF[0m[31m           [100%][0m
+================================== FAILURES ===================================
+[1m[31mg:\Download\testSoftware\Lab03\stlab03_work\test_functions.py[0m:50: assert 2 == 1
+[1m[31mg:\Download\testSoftware\Lab03\stlab03_work\test_parking.py[0m:40: AssertionError: assert True is False
+[1m[31mg:\Download\testSoftware\Lab03\stlab03_work\test_parking.py[0m:107: assert 2 == 1
+[1m[31mg:\Download\testSoftware\Lab03\stlab03_work\test_parking.py[0m:157: assert 5000 == 55000
+- generated xml file: g:\Download\testSoftware\Lab03\stlab03_work\reports\v1\junit.xml -
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.13.9-final-0 _______________
+
+Coverage JSON written to file reports\v1\coverage.json
+- Generated html report: file:///g:/Download/testSoftware/Lab03/stlab03_work/reports/v1/pytest_report.html -
+[36m[1m=========================== short test summary info ===========================[0m
+[31mFAILED[0m test_functions.py::[1mTestReq02_Hour::test_edge_exactly_60_minutes[0m - assert 2 == 1
+[31mFAILED[0m test_parking.py::[1mTestReq06_CanEnter::test_edge_debt_limit[100000-False][0m - AssertionError: assert True is False
+[31mFAILED[0m test_parking.py::[1mTestReq09_AlreadyInside::test_edge_already_inside_preserves_occupied_state[0m - assert 2 == 1
+[31mFAILED[0m test_parking.py::[1mTestReq12_LostTicket::test_edge_lost_ticket_adds_to_revenue_state[0m - assert 5000 == 55000
+[31m[31m[1m4 failed[0m, [32m58 passed[0m[31m in 0.25s[0m[0m
