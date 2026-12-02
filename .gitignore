@@ -40,5 +40,4 @@ STLab03 - Unit Testing (Code).ipynb
 *.pem
 
 # Temporary exclude unfinished PDF
-*.pdf
 Tex/
